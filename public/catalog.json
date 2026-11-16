@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "defaultSeasonId": "chapter-7-mini-season",
-  "assetVersion": "20261112-1",
+  "assetVersion": "20261115-1",
   "seasons": [
     {
       "schemaVersion": 1,
@@ -12,9 +12,9 @@
       "imageBase": "seasons/chapter-7-mini-season/sprites",
       "storageKey": "sprite-locker-progress-chapter-7-mini-season",
       "legacyStorageKeys": [],
-      "updatedDate": "November 12, 2026",
+      "updatedDate": "November 15, 2026",
       "patch": "v43.10",
-      "assetVersion": "20261112-1",
+      "assetVersion": "20261115-1",
       "familyOrder": [
         "Halfpeel'd",
         "Re-Pete",
@@ -25,10 +25,13 @@
         "Exmarks",
         "Sweet Dreams",
         "Lil' Squibbly",
+        "Squiplash",
         "Lil' Flacko",
         "Lil' Uzi Vert Jr.",
         "Plundarrgh",
-        "Transponder Snail"
+        "Transponder Snail",
+        "Mini Miku",
+        "Zee"
       ],
       "variantOrder": [
         "Base",
@@ -36,17 +39,42 @@
         "Cursed"
       ],
       "whatsNew": {
-        "title": "Cursed Kelper released",
-        "intro": "Epic’s v43.10 update releases the last missing Cursed variant.",
+        "title": "Seven new Sprites are live",
+        "intro": "Squiplash, Mini Miku, and Zee join the Treasure Hunters checklist.",
         "items": [
-          "Added Cursed Kelper with its actual Sprite artwork.",
-          "The checklist now contains 35 entries. Existing progress and shared lockers are preserved.",
-          "Mini Miku, Squiplash, other future Sprites, and Gold variants remain excluded."
+          "Added Base, Fortune, and Cursed Squiplash and Mini Miku.",
+          "Added Zee with its own Sprite portrait.",
+          "The checklist now shows 42 released entries. Your saved progress is preserved."
         ]
       },
       "unlockCodes": [],
       "otherAdminCodes": [],
       "families": [
+        {
+          "name": "Squiplash",
+          "rarity": "Epic",
+          "variants": [
+            "Base",
+            "Fortune",
+            "Cursed"
+          ]
+        },
+        {
+          "name": "Mini Miku",
+          "rarity": "Mythic",
+          "variants": [
+            "Base",
+            "Fortune",
+            "Cursed"
+          ]
+        },
+        {
+          "name": "Zee",
+          "rarity": "Mythic",
+          "variants": [
+            "Base"
+          ]
+        },
         {
           "name": "Halfpeel'd",
           "rarity": "Rare",
@@ -194,15 +222,15 @@
       },
       "unavailableFamilies": [],
       "releaseVerification": {
-        "date": "2026-11-12",
-        "trackerEntries": 35,
+        "date": "2026-11-15",
+        "trackerEntries": 42,
         "sources": [
-          "https://communities.epicgames.com/thread/captains-day-lil-uzi-vert-november-8/t3YN",
+          "https://communities.epicgames.com/thread/captains-day-miku-and-teto-november-15/J6yA",
           "https://www.reddit.com/r/FortniteBR/comments/1xu8af7/v4310_fortnite_treasure_hunters_update_notes/",
           "https://www.fortnite.com/battle-pass?lang=en-US",
           "https://fortnite.gg/sprites"
         ],
-        "note": "Epic BR Dev Team's live v43.10 update notes explicitly list Cursed Kelper under New Sprites Today, November 12. This authoritative release confirmation supersedes Fortnite.GG's older unreleased flag. November 15 Sprites and Gold variants are not added."
+        "note": "The November 15 Captain's Day has started. Fortnite.GG now lists Base, Fortune, and Cursed Squiplash and Mini Miku, plus Base Zee, as released; live acquisition is corroborated by today's in-game user report and current guides. Gold variants and Sir Oscar the Second remain unreleased and excluded."
       }
     },
     {
