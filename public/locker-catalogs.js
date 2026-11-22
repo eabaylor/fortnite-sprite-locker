@@ -1357,5 +1357,154 @@ export default {
         ]
       ]
     ]
+  },
+  "1682cda73d4d1cde": {
+    "season": "chapter-7-mini-season",
+    "families": [
+      [
+        "Sir Oscar the Second",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Squiplash",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Mini Miku",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Zee",
+        [
+          "Base"
+        ]
+      ],
+      [
+        "Halfpeel'd",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Re-Pete",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Barry O'Fish",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Chester",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Exmarks",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Wayfinder",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Kelper",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Sweet Dreams",
+        [
+          "Base"
+        ]
+      ],
+      [
+        "Lil' Squibbly",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Lil' Flacko",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Lil' Uzi Vert Jr.",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Plundarrgh",
+        [
+          "Base",
+          "Fortune",
+          "Cursed",
+          "Gold"
+        ]
+      ],
+      [
+        "Transponder Snail",
+        [
+          "Base"
+        ]
+      ]
+    ]
   }
 };

@@ -1,7 +1,7 @@
 window.SPRITE_CATALOGS = {
   "schemaVersion": 1,
   "defaultSeasonId": "chapter-7-mini-season",
-  "assetVersion": "20261115-1",
+  "assetVersion": "20261122-1",
   "seasons": [
     {
       "schemaVersion": 1,
@@ -12,9 +12,9 @@ window.SPRITE_CATALOGS = {
       "imageBase": "seasons/chapter-7-mini-season/sprites",
       "storageKey": "sprite-locker-progress-chapter-7-mini-season",
       "legacyStorageKeys": [],
-      "updatedDate": "November 15, 2026",
+      "updatedDate": "November 22, 2026",
       "patch": "v43.10",
-      "assetVersion": "20261115-1",
+      "assetVersion": "20261122-1",
       "familyOrder": [
         "Halfpeel'd",
         "Re-Pete",
@@ -31,32 +31,45 @@ window.SPRITE_CATALOGS = {
         "Plundarrgh",
         "Transponder Snail",
         "Mini Miku",
+        "Sir Oscar the Second",
         "Zee"
       ],
       "variantOrder": [
         "Base",
         "Fortune",
-        "Cursed"
+        "Cursed",
+        "Gold"
       ],
       "whatsNew": {
-        "title": "Seven new Sprites are live",
-        "intro": "Squiplash, Mini Miku, and Zee join the Treasure Hunters checklist.",
+        "title": "Sir Oscar and Gold Sprites are live",
+        "intro": "Oscar’s Captain’s Day adds 17 released entries to the Treasure Hunters checklist.",
         "items": [
-          "Added Base, Fortune, and Cursed Squiplash and Mini Miku.",
-          "Added Zee with its own Sprite portrait.",
-          "The checklist now shows 42 released entries. Your saved progress is preserved."
+          "Added Sir Oscar the Second in Base, Fortune, Cursed, and Gold.",
+          "Added Gold variants for 13 existing Sprite families.",
+          "The checklist now has 59 released entries. Your saved progress is unchanged."
         ]
       },
       "unlockCodes": [],
       "otherAdminCodes": [],
       "families": [
         {
+          "name": "Sir Oscar the Second",
+          "rarity": "Legendary",
+          "variants": [
+            "Base",
+            "Fortune",
+            "Cursed",
+            "Gold"
+          ]
+        },
+        {
           "name": "Squiplash",
           "rarity": "Epic",
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -65,7 +78,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -81,7 +95,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -90,7 +105,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -99,7 +115,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -108,7 +125,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -117,7 +135,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -126,7 +145,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -135,7 +155,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -151,7 +172,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -160,7 +182,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -169,7 +192,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -178,7 +202,8 @@ window.SPRITE_CATALOGS = {
           "variants": [
             "Base",
             "Fortune",
-            "Cursed"
+            "Cursed",
+            "Gold"
           ]
         },
         {
@@ -222,15 +247,15 @@ window.SPRITE_CATALOGS = {
       },
       "unavailableFamilies": [],
       "releaseVerification": {
-        "date": "2026-11-15",
-        "trackerEntries": 42,
+        "date": "2026-11-22",
+        "trackerEntries": 59,
         "sources": [
-          "https://communities.epicgames.com/thread/captains-day-miku-and-teto-november-15/J6yA",
-          "https://www.reddit.com/r/FortniteBR/comments/1xu8af7/v4310_fortnite_treasure_hunters_update_notes/",
+          "https://communities.epicgames.com/thread/captains-day-oscar-november-22/eOQD",
+          "https://www.vice.com/en/article/new-fortnite-sprites-november-22/",
           "https://www.fortnite.com/battle-pass?lang=en-US",
           "https://fortnite.gg/sprites"
         ],
-        "note": "The November 15 Captain's Day has started. Fortnite.GG now lists Base, Fortune, and Cursed Squiplash and Mini Miku, plus Base Zee, as released; live acquisition is corroborated by today's in-game user report and current guides. Gold variants and Sir Oscar the Second remain unreleased and excluded."
+        "note": "Epic’s November 22 Captain’s Day is underway. Fortnite.GG’s live roster now lists four Sir Oscar the Second forms and Gold forms for 13 existing families, matching the 17 additions reported by VICE."
       }
     },
     {

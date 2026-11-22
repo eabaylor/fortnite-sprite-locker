@@ -36,23 +36,22 @@ async function render() {
 test("catalog has unique active entries and matching artwork", async () => {
   assert.equal(catalog.seasonId, "chapter-7-mini-season");
   assert.equal(catalog.storageKey, "sprite-locker-progress-chapter-7-mini-season");
-  assert.equal(entries.length, 42);
-  assert.equal(entries.filter(({variant}) => variant === 'Cursed').length, 13);
-  for (const name of ["Squiplash", "Mini Miku"]) assert.deepEqual(catalog.families.find(f => f.name === name)?.variants, ["Base", "Fortune", "Cursed"]);
+  assert.equal(entries.length, 59);
+  assert.equal(entries.filter(({variant}) => variant === 'Cursed').length, 14);
+  for (const name of ["Squiplash", "Mini Miku", "Sir Oscar the Second"]) assert.deepEqual(catalog.families.find(f => f.name === name)?.variants, ["Base", "Fortune", "Cursed", "Gold"]);
   assert.deepEqual(catalog.families.find(f => f.name === "Zee")?.variants, ["Base"]);
-  assert.equal(catalog.families.some(f => f.name === "Sir Oscar the Second"), false);
-  assert.equal(entries.some(({variant}) => variant === "Gold"), false);
+  assert.equal(entries.filter(({variant}) => variant === "Gold").length, 14);
   assert.equal(catalog.unavailableFamilies.flatMap(f => f.variants).length, 0);
-  assert.deepEqual(catalog.families.find(({name}) => name === "Kelper")?.variants, ["Base", "Fortune", "Cursed"]);
+  assert.deepEqual(catalog.families.find(({name}) => name === "Kelper")?.variants, ["Base", "Fortune", "Cursed", "Gold"]);
   assert.equal(catalog.unavailableFamilies.some(({name}) => name === "Sweet Dreams"), false);
   assert.equal(catalog.gameNumbers["Re-Pete::Cursed"], 7);
   assert.equal(catalog.gameNumbers["Kelper::Cursed"], undefined, 'Unverified numbers must not be guessed');
   assert.equal(Object.keys(catalog.gameNumbers).length, 10);
   assert.deepEqual(catalog.families.find(({name}) => name === "Sweet Dreams")?.variants, ["Base"]);
-  assert.deepEqual(catalog.families.find(({name}) => name === "Lil' Uzi Vert Jr.")?.variants, ["Base", "Fortune", "Cursed"]);
+  assert.deepEqual(catalog.families.find(({name}) => name === "Lil' Uzi Vert Jr.")?.variants, ["Base", "Fortune", "Cursed", "Gold"]);
   assert.ok(catalog.whatsNew.items.length >= 1 && catalog.whatsNew.items.length <= 4);
-  assert.deepEqual(catalog.familyOrder, ["Halfpeel'd","Re-Pete","Barry O'Fish","Wayfinder","Chester","Kelper","Exmarks","Sweet Dreams","Lil' Squibbly","Squiplash","Lil' Flacko","Lil' Uzi Vert Jr.","Plundarrgh","Transponder Snail","Mini Miku","Zee"]);
-  assert.deepEqual(catalog.variantOrder, ["Base", "Fortune", "Cursed"]);
+  assert.deepEqual(catalog.familyOrder, ["Halfpeel'd","Re-Pete","Barry O'Fish","Wayfinder","Chester","Kelper","Exmarks","Sweet Dreams","Lil' Squibbly","Squiplash","Lil' Flacko","Lil' Uzi Vert Jr.","Plundarrgh","Transponder Snail","Mini Miku","Sir Oscar the Second","Zee"]);
+  assert.deepEqual(catalog.variantOrder, ["Base", "Fortune", "Cursed", "Gold"]);
   assert.deepEqual(new Set(catalog.familyOrder), new Set(catalog.families.map(({ name }) => name)));
   assert.deepEqual(new Set(catalog.variantOrder), new Set(catalog.families.flatMap(({ variants }) => variants)));
 
@@ -143,7 +142,7 @@ test("server renders the real tracker with current season and all cards", async 
   assert.doesNotMatch(html, /Sprite Codes/);
   assert.doesNotMatch(html, /Other Codes/);
   assert.doesNotMatch(html, /class="whats-new-trigger"/);
-  assert.equal((html.match(/class="sprite-card /g) ?? []).length, 42);
+  assert.equal((html.match(/class="sprite-card /g) ?? []).length, 59);
   const familyNames = [...html.matchAll(/<h3>([^<]+)<\/h3>/g)].map((match) => match[1].replaceAll('&#x27;', "'"));
   assert.deepEqual(familyNames, catalog.familyOrder);
   assert.doesNotMatch(html, /Your site is taking shape|Building your site/);

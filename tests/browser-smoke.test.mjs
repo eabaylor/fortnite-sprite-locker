@@ -66,15 +66,15 @@ window.addEventListener("load", async () => {
   const numberedRow = rows.find(row => row.querySelector('.locker-status-toggle').dataset.name === 'Re-Pete' && row.querySelector('.locker-status-toggle').dataset.variant === 'Base');
   const allNumbersHidden = numberedRow?.querySelector('strong').textContent === 'Re-Pete' && rows.every(row => !row.dataset.gameNumber && !/^#\d/.test(row.querySelector('strong').textContent));
   const statuses = rows.map(row => row.querySelector('.locker-status-toggle').dataset);
-  const releasedRosterShown = statuses.filter(({ variant }) => variant === 'Cursed').length === 13 && ['Squiplash', 'Mini Miku'].every(name => ['Base','Fortune','Cursed'].every(variant => statuses.some(s => s.name === name && s.variant === variant))) && statuses.some(s => s.name === 'Zee' && s.variant === 'Base') && statuses.every(({name, variant}) => name !== 'Sir Oscar the Second' && variant !== 'Gold');
+  const releasedRosterShown = statuses.length === 59 && statuses.filter(({ variant }) => variant === 'Cursed').length === 14 && statuses.filter(({ variant }) => variant === 'Gold').length === 14 && ['Squiplash', 'Mini Miku', 'Sir Oscar the Second'].every(name => ['Base','Fortune','Cursed','Gold'].every(variant => statuses.some(s => s.name === name && s.variant === variant))) && statuses.some(s => s.name === 'Zee' && s.variant === 'Base');
   const sweetDreamsRestored = rows.some(row => {
     const button = row.querySelector('.locker-status-toggle');
     return button.dataset.name === 'Sweet Dreams' && button.dataset.variant === 'Base' && button.textContent.trim() === 'Mastered';
   });
   const uziVariants = statuses.filter(({ name }) => name === "Lil' Uzi Vert Jr.").map(({ variant }) => variant);
   const familyNames = [...new Set(rows.map(row => row.querySelector('.locker-status-toggle').dataset.name))];
-  const threeVariantFamily = window.SPRITE_CATALOGS.seasons[0].families.find(f => f.variants.length === 3).name;
-  const firstVariants = rows.map(row => row.querySelector('.locker-status-toggle')).filter(b => b.dataset.name === threeVariantFamily).map(b => b.dataset.variant);
+  const firstFamily = window.SPRITE_CATALOGS.seasons[0].familyOrder[0];
+  const firstVariants = statuses.filter(({ name }) => name === firstFamily).map(({ variant }) => variant);
   const firstButton = rows[0].querySelector('.locker-status-toggle');
   const {name, variant} = firstButton.dataset;
   const ownButton = () => document.querySelector('.locker-status-toggle[data-name="' + CSS.escape(name) + '"][data-variant="' + CSS.escape(variant) + '"]');
@@ -305,7 +305,7 @@ window.addEventListener("load", async () => {
   result.codesMobile = codeRect.left >= 0 && codeRect.right <= document.documentElement.clientWidth && document.documentElement.scrollWidth === document.documentElement.clientWidth;
   document.querySelector('#code-guide-close').click();
   seasonPicker.value = window.SPRITE_CATALOGS.defaultSeasonId; seasonPicker.dispatchEvent(new Event('change'));
-  for (let i = 0; i < 100 && document.querySelectorAll('.locker-list-row').length !== 42; i++) await new Promise(resolve => setTimeout(resolve, 20));
+  for (let i = 0; i < 100 && document.querySelectorAll('.locker-list-row').length !== 59; i++) await new Promise(resolve => setTimeout(resolve, 20));
   result.seasonProgressPreserved = localStorage.getItem(window.SPRITE_CATALOGS.seasons[0].storageKey) === currentProgressBefore;
   result.newSeasonRewardsHidden = document.querySelector('#admin-codes-trigger').hidden;
   status.value = 'not-mastered'; status.dispatchEvent(new Event('change'));
@@ -511,11 +511,11 @@ test("live static tracker works at 320px in a real browser", async (context) => 
     assert.equal(audit.archivedProgressVisible, true);
     assert.equal(audit.seasonProgressPreserved, true);
     assert.equal(audit.newSeasonRewardsHidden, true);
-    assert.deepEqual(audit.firstVariants, ["Base", "Fortune", "Cursed"]);
+    assert.deepEqual(audit.firstVariants, ["Base", "Fortune", "Cursed", "Gold"]);
     assert.equal(audit.allNumbersHidden, true);
     assert.equal(audit.releasedRosterShown, true);
     assert.equal(audit.sweetDreamsRestored, true);
-    assert.deepEqual(audit.uziVariants, ["Base", "Fortune", "Cursed"]);
+    assert.deepEqual(audit.uziVariants, ["Base", "Fortune", "Cursed", "Gold"]);
     assert.equal(audit.hiddenProgressPreserved, true);
     assert.equal(audit.playerSetupError, undefined);
     for (const check of ['simplePlayerJoined', 'everyoneAutomatic', 'testerSuppressed', 'playerHidden', 'playerShownAgain', 'joinKeepsProgress', 'joinNoOverflow', 'namePanelCollapsed', 'namePanelReopens', 'joinUnlocksEditing']) assert.equal(audit[check], true, check);
