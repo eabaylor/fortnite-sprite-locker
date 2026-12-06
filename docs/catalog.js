@@ -1,8 +1,170 @@
 window.SPRITE_CATALOGS = {
   "schemaVersion": 1,
-  "defaultSeasonId": "chapter-7-mini-season",
-  "assetVersion": "20261122-1",
+  "defaultSeasonId": "fortnite-infinite-season-1",
+  "assetVersion": "20261206-1",
   "seasons": [
+    {
+      "schemaVersion": 1,
+      "seasonId": "fortnite-infinite-season-1",
+      "chapter": "Fortnite Infinite",
+      "season": "Season 1",
+      "seasonTheme": "Infinite",
+      "imageBase": "seasons/fortnite-infinite-season-1/sprites",
+      "storageKey": "sprite-locker-progress-fortnite-infinite-season-1",
+      "legacyStorageKeys": [],
+      "updatedDate": "December 6, 2026",
+      "patch": "v44.00",
+      "assetVersion": "20261206-1",
+      "familyOrder": [
+        "Nox",
+        "Specks",
+        "Stitchup",
+        "Fixem",
+        "Burdie",
+        "Durrry",
+        "Maddival",
+        "Cammo",
+        "Dirk",
+        "Fin",
+        "Water",
+        "Ghost",
+        "Peeky Peely"
+      ],
+      "variantOrder": [
+        "Base",
+        "Infinite",
+        "Out of Time"
+      ],
+      "whatsNew": {
+        "title": "Infinite Season 1 is live",
+        "intro": "The checklist starts fresh with 24 released Sprite forms.",
+        "items": [
+          "Track 10 new Sprite families and their Infinite variants, plus the Out of Time form of Nox.",
+          "Water, Ghost, and Peeky Peely return at launch.",
+          "Your Treasure Hunters checklist and saved progress are still available in the season picker."
+        ]
+      },
+      "unlockCodes": [],
+      "otherAdminCodes": [],
+      "families": [
+        {
+          "name": "Nox",
+          "rarity": "Legendary",
+          "variants": [
+            "Base",
+            "Out of Time",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Specks",
+          "rarity": "Rare",
+          "variants": [
+            "Base",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Stitchup",
+          "rarity": "Rare",
+          "variants": [
+            "Base",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Fixem",
+          "rarity": "Rare",
+          "variants": [
+            "Base",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Burdie",
+          "rarity": "Epic",
+          "variants": [
+            "Base",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Durrry",
+          "rarity": "Epic",
+          "variants": [
+            "Base",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Maddival",
+          "rarity": "Epic",
+          "variants": [
+            "Base",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Cammo",
+          "rarity": "Legendary",
+          "variants": [
+            "Base",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Dirk",
+          "rarity": "Legendary",
+          "variants": [
+            "Base",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Fin",
+          "rarity": "Mythic",
+          "variants": [
+            "Base",
+            "Infinite"
+          ]
+        },
+        {
+          "name": "Water",
+          "rarity": "Rare",
+          "variants": [
+            "Base"
+          ]
+        },
+        {
+          "name": "Ghost",
+          "rarity": "Epic",
+          "variants": [
+            "Base"
+          ]
+        },
+        {
+          "name": "Peeky Peely",
+          "rarity": "Legendary",
+          "variants": [
+            "Base"
+          ]
+        }
+      ],
+      "sourceUrl": "https://fortnite.gg/sprites",
+      "officialSourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+      "unavailableFamilies": [],
+      "releaseVerification": {
+        "date": "2026-12-06",
+        "trackerEntries": 24,
+        "sources": [
+          "https://www.fortnite.com/battle-pass",
+          "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+          "https://fortnite.gg/sprites",
+          "https://spritechecklist.org/new-sprites/"
+        ],
+        "note": "Ten new families, the already-awarded Out of Time Nox, and three returning Base forms are live. Future rotation entries and unverified Unvaulted forms are excluded."
+      }
+    },
     {
       "schemaVersion": 1,
       "seasonId": "chapter-7-mini-season",

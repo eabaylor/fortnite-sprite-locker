@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import currentCatalog from "@/data/catalog.json";
 import previousCatalog from "@/archive/chapter-7-season-3.json";
 import overrideCatalog from "@/archive/chapter-7-season-4.json";
+import treasureHuntersCatalog from "@/archive/chapter-7-mini-season.json";
 import LockerTools from "./LockerTools";
 import { requirePlayerName } from "../public/locker-tools.js";
 
@@ -51,7 +52,7 @@ type Progress = Record<string, SpriteState>;
 type Filter = "all" | "missing" | "not-mastered" | "acquired" | "acquired-unmastered" | "mastered";
 type ViewMode = "compact" | "classic" | "list";
 
-const CATALOGS = [currentCatalog, overrideCatalog, previousCatalog] as SeasonCatalog[];
+const CATALOGS = [currentCatalog, treasureHuntersCatalog, overrideCatalog, previousCatalog] as SeasonCatalog[];
 const DEFAULT_SEASON_ID = currentCatalog.seasonId;
 const RELEASE_VERSION = currentCatalog.assetVersion;
 const WHATS_NEW = currentCatalog.whatsNew;

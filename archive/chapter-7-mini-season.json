@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "chapter-7-mini-season",
+  "chapter": "Chapter 7",
+  "season": "Mini Season",
+  "seasonTheme": "Treasure Hunters",
+  "imageBase": "seasons/chapter-7-mini-season/sprites",
+  "storageKey": "sprite-locker-progress-chapter-7-mini-season",
+  "legacyStorageKeys": [],
+  "updatedDate": "November 22, 2026",
+  "patch": "v43.10",
+  "assetVersion": "20261122-1",
+  "familyOrder": [
+    "Halfpeel'd",
+    "Re-Pete",
+    "Barry O'Fish",
+    "Wayfinder",
+    "Chester",
+    "Kelper",
+    "Exmarks",
+    "Sweet Dreams",
+    "Lil' Squibbly",
+    "Squiplash",
+    "Lil' Flacko",
+    "Lil' Uzi Vert Jr.",
+    "Plundarrgh",
+    "Transponder Snail",
+    "Mini Miku",
+    "Sir Oscar the Second",
+    "Zee"
+  ],
+  "variantOrder": [
+    "Base",
+    "Fortune",
+    "Cursed",
+    "Gold"
+  ],
+  "whatsNew": {
+    "title": "Sir Oscar and Gold Sprites are live",
+    "intro": "Oscar’s Captain’s Day adds 17 released entries to the Treasure Hunters checklist.",
+    "items": [
+      "Added Sir Oscar the Second in Base, Fortune, Cursed, and Gold.",
+      "Added Gold variants for 13 existing Sprite families.",
+      "The checklist now has 59 released entries. Your saved progress is unchanged."
+    ]
+  },
+  "unlockCodes": [],
+  "otherAdminCodes": [],
+  "families": [
+    {
+      "name": "Sir Oscar the Second",
+      "rarity": "Legendary",
+      "variants": ["Base", "Fortune", "Cursed", "Gold"]
+    },
+    {
+      "name": "Squiplash",
+      "rarity": "Epic",
+      "variants": ["Base", "Fortune", "Cursed", "Gold"]
+    },
+    {
+      "name": "Mini Miku",
+      "rarity": "Mythic",
+      "variants": ["Base", "Fortune", "Cursed", "Gold"]
+    },
+    {
+      "name": "Zee",
+      "rarity": "Mythic",
+      "variants": ["Base"]
+    },
+    {
+      "name": "Halfpeel'd",
+      "rarity": "Rare",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Re-Pete",
+      "rarity": "Rare",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Barry O'Fish",
+      "rarity": "Rare",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Chester",
+      "rarity": "Epic",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Exmarks",
+      "rarity": "Epic",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Wayfinder",
+      "rarity": "Epic",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Kelper",
+      "rarity": "Epic",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Sweet Dreams",
+      "rarity": "Mythic",
+      "variants": [
+        "Base"
+      ]
+    },
+    {
+      "name": "Lil' Squibbly",
+      "rarity": "Epic",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Lil' Flacko",
+      "rarity": "Legendary",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Lil' Uzi Vert Jr.",
+      "rarity": "Legendary",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Plundarrgh",
+      "rarity": "Mythic",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Transponder Snail",
+      "rarity": "Legendary",
+      "variants": [
+        "Base"
+      ]
+    }
+  ],
+  "sourceUrl": "https://fortnite.gg/sprites",
+  "officialSourceUrl": "https://communities.epicgames.com/thread/set-sail-for-fortnite-treasure-hunters-the-greatest-adventure-of-all-time/Pmud",
+  "inGameReference": {
+    "source": "User-supplied PlayStation list and screenshot, November 1, 2026",
+    "reportedTotal": 33,
+    "cursedNumbers": {
+      "Halfpeel'd": 3,
+      "Re-Pete": 7,
+      "Barry O'Fish": 11,
+      "Wayfinder": 15,
+      "Chester": 19,
+      "Exmarks": 27,
+      "Lil' Squibbly": 31,
+      "Lil' Flacko": 39,
+      "Lil' Uzi Vert Jr.": 43,
+      "Plundarrgh": 51
+    },
+    "note": "The 33-entry checklist includes in-game collection entries; availability may be time-gated. gameNumbers contains only the ten user-confirmed numbers. No additional numbers are inferred from spacing, website order, or image filenames."
+  },
+  "gameNumbers": {
+    "Halfpeel'd::Cursed": 3,
+    "Re-Pete::Cursed": 7,
+    "Barry O'Fish::Cursed": 11,
+    "Wayfinder::Cursed": 15,
+    "Chester::Cursed": 19,
+    "Exmarks::Cursed": 27,
+    "Lil' Squibbly::Cursed": 31,
+    "Lil' Flacko::Cursed": 39,
+    "Lil' Uzi Vert Jr.::Cursed": 43,
+    "Plundarrgh::Cursed": 51
+  },
+  "unavailableFamilies": [],
+  "releaseVerification": {
+    "date": "2026-11-22",
+    "trackerEntries": 59,
+    "sources": [
+      "https://communities.epicgames.com/thread/captains-day-oscar-november-22/eOQD",
+      "https://www.vice.com/en/article/new-fortnite-sprites-november-22/",
+      "https://www.fortnite.com/battle-pass?lang=en-US",
+      "https://fortnite.gg/sprites"
+    ],
+    "note": "Epic’s November 22 Captain’s Day is underway. Fortnite.GG’s live roster now lists four Sir Oscar the Second forms and Gold forms for 13 existing families, matching the 17 additions reported by VICE."
+  }
+}

@@ -1506,5 +1506,99 @@ export default {
         ]
       ]
     ]
+  },
+  "85e3192010c47c93": {
+    "season": "fortnite-infinite-season-1",
+    "families": [
+      [
+        "Nox",
+        [
+          "Base",
+          "Out of Time",
+          "Infinite"
+        ]
+      ],
+      [
+        "Specks",
+        [
+          "Base",
+          "Infinite"
+        ]
+      ],
+      [
+        "Stitchup",
+        [
+          "Base",
+          "Infinite"
+        ]
+      ],
+      [
+        "Fixem",
+        [
+          "Base",
+          "Infinite"
+        ]
+      ],
+      [
+        "Burdie",
+        [
+          "Base",
+          "Infinite"
+        ]
+      ],
+      [
+        "Durrry",
+        [
+          "Base",
+          "Infinite"
+        ]
+      ],
+      [
+        "Maddival",
+        [
+          "Base",
+          "Infinite"
+        ]
+      ],
+      [
+        "Cammo",
+        [
+          "Base",
+          "Infinite"
+        ]
+      ],
+      [
+        "Dirk",
+        [
+          "Base",
+          "Infinite"
+        ]
+      ],
+      [
+        "Fin",
+        [
+          "Base",
+          "Infinite"
+        ]
+      ],
+      [
+        "Water",
+        [
+          "Base"
+        ]
+      ],
+      [
+        "Ghost",
+        [
+          "Base"
+        ]
+      ],
+      [
+        "Peeky Peely",
+        [
+          "Base"
+        ]
+      ]
+    ]
   }
 };

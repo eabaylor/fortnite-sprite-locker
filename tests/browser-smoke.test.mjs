@@ -41,6 +41,10 @@ function browserHarness() {
   return `<script>
 localStorage.setItem('sprite-locker-progress-chapter-7-mini-season', JSON.stringify({"Halfpeel'd::Cursed":{acquired:true,mastered:true},"Sweet Dreams::Base":{acquired:true,mastered:true}}));
 window.addEventListener("load", async () => {
+  const currentKey = window.SPRITE_CATALOGS.seasons[0].storageKey;
+  const freshSeasonProgress = !Object.values(JSON.parse(localStorage.getItem(currentKey) || '{}')).some(s => s.acquired || s.mastered);
+  localStorage.setItem(currentKey, JSON.stringify({'Water::Base':{acquired:true,mastered:true},'Ghost::Base':{acquired:true,mastered:true}}));
+  window.dispatchEvent(new Event('focus'));
   localStorage.setItem('sprite-locker-progress-chapter-7-season-4', JSON.stringify({ 'Adventure::Base': { acquired: true, mastered: true } }));
   for (let i = 0; i < 100 && !document.querySelector('.locker-sharing'); i++) await new Promise(resolve => setTimeout(resolve, 20));
   const defaultList = !document.querySelector('#locker-tools-host').hidden && document.querySelector('#sprite-list').hidden;
@@ -58,20 +62,14 @@ window.addEventListener("load", async () => {
   const showOutsideCollapsed = !document.querySelector('.locker-compare-filter').closest('details') && !document.querySelector('.locker-compare-filter').disabled;
   const initialShow = document.querySelector('.locker-compare-filter');
   initialShow.value = 'im-missing'; initialShow.dispatchEvent(new Event('change'));
-  const missingWithoutFriends = document.querySelectorAll('.locker-list-row').length === window.SPRITE_CATALOGS.seasons[0].families.reduce((n, f) => n + f.variants.length, 0) - 2 && !document.querySelector('.locker-status-toggle[data-name="Sweet Dreams"]') && ![...document.querySelectorAll('.locker-status-toggle[data-variant="Cursed"]')].some(button => button.dataset.name === "Halfpeel'd");
+  const missingWithoutFriends = document.querySelectorAll('.locker-list-row').length === 22 && !document.querySelector('.locker-status-toggle[data-name="Water"]') && !document.querySelector('.locker-status-toggle[data-name="Ghost"]');
   initialShow.value = 'all'; initialShow.dispatchEvent(new Event('change'));
   const status = document.querySelector("#status-filter");
   const defaultStatusAll = status.value === "all";
   const rows = [...document.querySelectorAll('.locker-list-row')];
-  const numberedRow = rows.find(row => row.querySelector('.locker-status-toggle').dataset.name === 'Re-Pete' && row.querySelector('.locker-status-toggle').dataset.variant === 'Base');
-  const allNumbersHidden = numberedRow?.querySelector('strong').textContent === 'Re-Pete' && rows.every(row => !row.dataset.gameNumber && !/^#\d/.test(row.querySelector('strong').textContent));
+  const allNumbersHidden = rows.every(row => !row.dataset.gameNumber && !/^#\d/.test(row.querySelector('strong').textContent));
   const statuses = rows.map(row => row.querySelector('.locker-status-toggle').dataset);
-  const releasedRosterShown = statuses.length === 59 && statuses.filter(({ variant }) => variant === 'Cursed').length === 14 && statuses.filter(({ variant }) => variant === 'Gold').length === 14 && ['Squiplash', 'Mini Miku', 'Sir Oscar the Second'].every(name => ['Base','Fortune','Cursed','Gold'].every(variant => statuses.some(s => s.name === name && s.variant === variant))) && statuses.some(s => s.name === 'Zee' && s.variant === 'Base');
-  const sweetDreamsRestored = rows.some(row => {
-    const button = row.querySelector('.locker-status-toggle');
-    return button.dataset.name === 'Sweet Dreams' && button.dataset.variant === 'Base' && button.textContent.trim() === 'Mastered';
-  });
-  const uziVariants = statuses.filter(({ name }) => name === "Lil' Uzi Vert Jr.").map(({ variant }) => variant);
+  const releasedRosterShown = statuses.length === 24 && statuses.filter(({ variant }) => variant === 'Infinite').length === 10 && statuses.some(s => s.name === 'Nox' && s.variant === 'Out of Time') && ['Water','Ghost','Peeky Peely'].every(name => statuses.some(s => s.name === name && s.variant === 'Base')) && statuses.every(s => !['Air','Seven','Aura','Zero Point','Sir Oscar the Second'].includes(s.name));
   const familyNames = [...new Set(rows.map(row => row.querySelector('.locker-status-toggle').dataset.name))];
   const firstFamily = window.SPRITE_CATALOGS.seasons[0].familyOrder[0];
   const firstVariants = statuses.filter(({ name }) => name === firstFamily).map(({ variant }) => variant);
@@ -123,9 +121,7 @@ window.addEventListener("load", async () => {
     firstVariants,
     allNumbersHidden,
     releasedRosterShown,
-    sweetDreamsRestored,
-    uziVariants,
-    hiddenProgressPreserved: ["Halfpeel'd::Cursed", "Sweet Dreams::Base"].every(key => JSON.parse(localStorage.getItem(window.SPRITE_CATALOGS.seasons[0].storageKey))[key]?.mastered),
+    freshSeasonProgress,
   };
   menu.open = false;
   try {
@@ -280,6 +276,9 @@ window.addEventListener("load", async () => {
   document.querySelector('#whats-new-close').click();
   const seasonPicker = document.querySelector('#season-select');
   const currentProgressBefore = localStorage.getItem(window.SPRITE_CATALOGS.seasons[0].storageKey);
+  seasonPicker.value = 'chapter-7-mini-season'; seasonPicker.dispatchEvent(new Event('change'));
+  for (let i = 0; i < 100 && document.querySelectorAll('.locker-list-row').length !== 59; i++) await new Promise(resolve => setTimeout(resolve, 20));
+  result.treasureHuntersPreserved = document.querySelectorAll('.locker-list-row').length === 59 && [...document.querySelectorAll('.locker-status-toggle[data-name="Sweet Dreams"]')].some(button => button.textContent.trim() === 'Mastered');
   seasonPicker.value = 'chapter-7-season-4'; seasonPicker.dispatchEvent(new Event('change'));
   for (let i = 0; i < 100 && document.querySelectorAll('.locker-list-row').length !== 162; i++) await new Promise(resolve => setTimeout(resolve, 20));
   result.archivedSeasonCount = document.querySelectorAll('.locker-list-row').length;
@@ -305,7 +304,7 @@ window.addEventListener("load", async () => {
   result.codesMobile = codeRect.left >= 0 && codeRect.right <= document.documentElement.clientWidth && document.documentElement.scrollWidth === document.documentElement.clientWidth;
   document.querySelector('#code-guide-close').click();
   seasonPicker.value = window.SPRITE_CATALOGS.defaultSeasonId; seasonPicker.dispatchEvent(new Event('change'));
-  for (let i = 0; i < 100 && document.querySelectorAll('.locker-list-row').length !== 59; i++) await new Promise(resolve => setTimeout(resolve, 20));
+  for (let i = 0; i < 100 && document.querySelectorAll('.locker-list-row').length !== 24; i++) await new Promise(resolve => setTimeout(resolve, 20));
   result.seasonProgressPreserved = localStorage.getItem(window.SPRITE_CATALOGS.seasons[0].storageKey) === currentProgressBefore;
   result.newSeasonRewardsHidden = document.querySelector('#admin-codes-trigger').hidden;
   status.value = 'not-mastered'; status.dispatchEvent(new Event('change'));
@@ -511,12 +510,11 @@ test("live static tracker works at 320px in a real browser", async (context) => 
     assert.equal(audit.archivedProgressVisible, true);
     assert.equal(audit.seasonProgressPreserved, true);
     assert.equal(audit.newSeasonRewardsHidden, true);
-    assert.deepEqual(audit.firstVariants, ["Base", "Fortune", "Cursed", "Gold"]);
+    assert.deepEqual(audit.firstVariants, ["Base", "Infinite", "Out of Time"]);
     assert.equal(audit.allNumbersHidden, true);
     assert.equal(audit.releasedRosterShown, true);
-    assert.equal(audit.sweetDreamsRestored, true);
-    assert.deepEqual(audit.uziVariants, ["Base", "Fortune", "Cursed", "Gold"]);
-    assert.equal(audit.hiddenProgressPreserved, true);
+    assert.equal(audit.freshSeasonProgress, true);
+    assert.equal(audit.treasureHuntersPreserved, true);
     assert.equal(audit.playerSetupError, undefined);
     for (const check of ['simplePlayerJoined', 'everyoneAutomatic', 'testerSuppressed', 'playerHidden', 'playerShownAgain', 'joinKeepsProgress', 'joinNoOverflow', 'namePanelCollapsed', 'namePanelReopens', 'joinUnlocksEditing']) assert.equal(audit[check], true, check);
   } finally {

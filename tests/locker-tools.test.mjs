@@ -8,7 +8,7 @@ import { makeSnapshot, encodeSnapshot, decodeSnapshot, matchesComparison, matche
 const season = { seasonId: "test-season", families: [{ name: "Honey", variants: ["Base", "Gold"] }, { name: "One Wish Willow", variants: ["Base"] }] };
 
 test('older 33-entry shared lockers remain readable after the release-only correction', async () => {
-  const current = JSON.parse(await readFile(new URL('../data/catalog.json', import.meta.url), 'utf8'));
+  const current = JSON.parse(await readFile(new URL('../archive/chapter-7-mini-season.json', import.meta.url), 'utf8'));
   const old = Object.values(snapshotCatalogs).find(c => c.season === current.seasonId && c.families.reduce((n, f) => n + f[1].length, 0) === 33);
   assert.ok(old, 'The old snapshot dictionary must remain immutable');
   const historical = { seasonId: old.season, families: old.families.map(([name, variants]) => ({ name, variants })) };

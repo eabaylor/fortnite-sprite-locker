@@ -6,11 +6,12 @@ const root = new URL("../", import.meta.url);
 const current = JSON.parse(await readFile(new URL("data/catalog.json", root), "utf8"));
 const previous = JSON.parse(await readFile(new URL("archive/chapter-7-season-3.json", root), "utf8"));
 const override = JSON.parse(await readFile(new URL("archive/chapter-7-season-4.json", root), "utf8"));
+const treasureHunters = JSON.parse(await readFile(new URL("archive/chapter-7-mini-season.json", root), "utf8"));
 const bundle = {
   schemaVersion: 1,
   defaultSeasonId: current.seasonId,
   assetVersion: current.assetVersion,
-  seasons: [current, override, previous],
+  seasons: [current, treasureHunters, override, previous],
 };
 const total = current.families.reduce((sum, family) => sum + family.variants.length, 0);
 

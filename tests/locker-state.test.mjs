@@ -54,9 +54,9 @@ test('opt-in only, same live ID updates, pause persists, friends survive refresh
     assert.equal(sync.owner(season.seasonId), undefined);
     const owner = await sync.enable(season, 'Eric');
     assert.equal(owner.id, id); assert.equal(uploads, 1);
-    localStorage.setItem(season.storageKey, JSON.stringify({ 'Chester::Fortune': { acquired: true, mastered: true } }));
+    localStorage.setItem(season.storageKey, JSON.stringify({ 'Nox::Infinite': { acquired: true, mastered: true } }));
     await sync.sync(); assert.equal(uploads, 2); assert.equal(sync.owner(season.seasonId).id, id);
-    assert.equal(codec.decodeSnapshot(record.token).entries.get('Chester::Fortune'), 2);
+    assert.equal(codec.decodeSnapshot(record.token).entries.get('Nox::Infinite'), 2);
     await assert.rejects(() => sync.add('', id), /own locker/);
     await sync.add('', 'Friend0000000001');
     assert.equal(sync.friends[0].live, true);
@@ -73,7 +73,7 @@ test('opt-in only, same live ID updates, pause persists, friends survive refresh
     assert.equal(sync.owner(previous.seasonId), undefined, 'New seasons never opt in automatically');
     offline = true; await sync.refresh();
     assert.equal(sync.friends.length, 2); assert.match(sync.friends[0].error, /Last saved snapshot/);
-    assert.equal(sync.friends[0].entries.get('Chester::Fortune'), 2, 'Offline keeps last known state');
+    assert.equal(sync.friends[0].entries.get('Nox::Infinite'), 2, 'Offline keeps last known state');
     assert.ok(saved.has(LIVE_KEY));
     for (const name of ['Carl', 'Sharon', 'MamaPjama', 'Tester']) await sync.add(codec.encodeSnapshot(codec.makeSnapshot(season, {}, name)), null);
     assert.equal(sync.friends.filter(f => f.season === season.seasonId).length, 5);
@@ -108,14 +108,14 @@ test('one player name joins seasons, discovers everyone, and remembers hidden pl
   };
   let sync;
   try {
-    const progress = JSON.stringify({ 'Chester::Fortune': { acquired: true, mastered: true } });
+    const progress = JSON.stringify({ 'Nox::Infinite': { acquired: true, mastered: true } });
     saved.set(season.storageKey, progress);
     sync = createLockerSync([season, previous], codec);
     await sync.sync(); assert.equal(uploads, 0, 'No data uploaded before Save & join');
     await sync.join(season, '  Eric  ');
     assert.equal(sync.profile.name, 'Eric'); assert.ok(sync.owner(season.seasonId).listed);
     assert.equal(JSON.parse(Buffer.from(records.get(sync.owner(season.seasonId).id).token, 'base64url')).v, 1);
-    assert.equal(codec.decodeSnapshot(records.get(sync.owner(season.seasonId).id).token).entries.get('Chester::Fortune'), 2);
+    assert.equal(codec.decodeSnapshot(records.get(sync.owner(season.seasonId).id).token).entries.get('Nox::Infinite'), 2);
     const roster = [];
     for (let i = 0; i < 8; i++) {
       const id = `Player${String(i).padStart(10, '0')}`, name = `Player ${i}`;
