@@ -62,14 +62,14 @@ window.addEventListener("load", async () => {
   const showOutsideCollapsed = !document.querySelector('.locker-compare-filter').closest('details') && !document.querySelector('.locker-compare-filter').disabled;
   const initialShow = document.querySelector('.locker-compare-filter');
   initialShow.value = 'im-missing'; initialShow.dispatchEvent(new Event('change'));
-  const missingWithoutFriends = document.querySelectorAll('.locker-list-row').length === 22 && !document.querySelector('.locker-status-toggle[data-name="Water"]') && !document.querySelector('.locker-status-toggle[data-name="Ghost"]');
+  const missingWithoutFriends = document.querySelectorAll('.locker-list-row').length === 36 && !document.querySelector('.locker-status-toggle[data-name="Water"][data-variant="Base"]') && !document.querySelector('.locker-status-toggle[data-name="Ghost"][data-variant="Base"]');
   initialShow.value = 'all'; initialShow.dispatchEvent(new Event('change'));
   const status = document.querySelector("#status-filter");
   const defaultStatusAll = status.value === "all";
   const rows = [...document.querySelectorAll('.locker-list-row')];
   const allNumbersHidden = rows.every(row => !row.dataset.gameNumber && !/^#\d/.test(row.querySelector('strong').textContent));
   const statuses = rows.map(row => row.querySelector('.locker-status-toggle').dataset);
-  const releasedRosterShown = statuses.length === 24 && statuses.filter(({ variant }) => variant === 'Infinite').length === 10 && statuses.some(s => s.name === 'Nox' && s.variant === 'Out of Time') && ['Water','Ghost','Peeky Peely'].every(name => statuses.some(s => s.name === name && s.variant === 'Base')) && statuses.every(s => !['Air','Seven','Aura','Zero Point','Sir Oscar the Second'].includes(s.name));
+  const releasedRosterShown = statuses.length === 38 && statuses.filter(({ variant }) => variant === 'Infinite').length === 10 && statuses.some(s => s.name === 'Nox' && s.variant === 'Out of Time') && [['Water', 7], ['Ghost', 5], ['Peeky Peely', 5]].every(([name, count]) => statuses.filter(s => s.name === name).length === count) && statuses.every(s => !['Air','Seven','Aura','Zero Point','Sir Oscar the Second'].includes(s.name));
   const familyNames = [...new Set(rows.map(row => row.querySelector('.locker-status-toggle').dataset.name))];
   const firstFamily = window.SPRITE_CATALOGS.seasons[0].familyOrder[0];
   const firstVariants = statuses.filter(({ name }) => name === firstFamily).map(({ variant }) => variant);
@@ -304,7 +304,7 @@ window.addEventListener("load", async () => {
   result.codesMobile = codeRect.left >= 0 && codeRect.right <= document.documentElement.clientWidth && document.documentElement.scrollWidth === document.documentElement.clientWidth;
   document.querySelector('#code-guide-close').click();
   seasonPicker.value = window.SPRITE_CATALOGS.defaultSeasonId; seasonPicker.dispatchEvent(new Event('change'));
-  for (let i = 0; i < 100 && document.querySelectorAll('.locker-list-row').length !== 24; i++) await new Promise(resolve => setTimeout(resolve, 20));
+  for (let i = 0; i < 100 && document.querySelectorAll('.locker-list-row').length !== 38; i++) await new Promise(resolve => setTimeout(resolve, 20));
   result.seasonProgressPreserved = localStorage.getItem(window.SPRITE_CATALOGS.seasons[0].storageKey) === currentProgressBefore;
   result.newSeasonRewardsHidden = document.querySelector('#admin-codes-trigger').hidden;
   status.value = 'not-mastered'; status.dispatchEvent(new Event('change'));

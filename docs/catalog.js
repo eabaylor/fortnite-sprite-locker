@@ -1,7 +1,7 @@
 window.SPRITE_CATALOGS = {
   "schemaVersion": 1,
   "defaultSeasonId": "fortnite-infinite-season-1",
-  "assetVersion": "20261206-1",
+  "assetVersion": "20261207-1",
   "seasons": [
     {
       "schemaVersion": 1,
@@ -12,9 +12,9 @@ window.SPRITE_CATALOGS = {
       "imageBase": "seasons/fortnite-infinite-season-1/sprites",
       "storageKey": "sprite-locker-progress-fortnite-infinite-season-1",
       "legacyStorageKeys": [],
-      "updatedDate": "December 6, 2026",
+      "updatedDate": "December 7, 2026",
       "patch": "v44.00",
-      "assetVersion": "20261206-1",
+      "assetVersion": "20261207-1",
       "familyOrder": [
         "Nox",
         "Specks",
@@ -33,15 +33,21 @@ window.SPRITE_CATALOGS = {
       "variantOrder": [
         "Base",
         "Infinite",
-        "Out of Time"
+        "Out of Time",
+        "Gold",
+        "Quack",
+        "Gummy",
+        "Galaxy",
+        "Gem",
+        "Holofoil"
       ],
       "whatsNew": {
-        "title": "Infinite Season 1 is live",
-        "intro": "The checklist starts fresh with 24 released Sprite forms.",
+        "title": "14 returning Sprite variants",
+        "intro": "The Infinite Season 1 checklist now includes 38 released forms.",
         "items": [
-          "Track 10 new Sprite families and their Infinite variants, plus the Out of Time form of Nox.",
-          "Water, Ghost, and Peeky Peely return at launch.",
-          "Your Treasure Hunters checklist and saved progress are still available in the season picker."
+          "Water adds Gold, Quack, Gummy, Galaxy, Gem, and Holofoil.",
+          "Ghost and Peeky Peely each add Gold, Gummy, Galaxy, and Holofoil.",
+          "Your existing Infinite Season 1 progress is unchanged."
         ]
       },
       "unlockCodes": [],
@@ -132,21 +138,35 @@ window.SPRITE_CATALOGS = {
           "name": "Water",
           "rarity": "Rare",
           "variants": [
-            "Base"
+            "Base",
+            "Gold",
+            "Quack",
+            "Gummy",
+            "Galaxy",
+            "Gem",
+            "Holofoil"
           ]
         },
         {
           "name": "Ghost",
           "rarity": "Epic",
           "variants": [
-            "Base"
+            "Base",
+            "Gold",
+            "Gummy",
+            "Galaxy",
+            "Holofoil"
           ]
         },
         {
           "name": "Peeky Peely",
           "rarity": "Legendary",
           "variants": [
-            "Base"
+            "Base",
+            "Gold",
+            "Gummy",
+            "Galaxy",
+            "Holofoil"
           ]
         }
       ],
@@ -154,15 +174,16 @@ window.SPRITE_CATALOGS = {
       "officialSourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
       "unavailableFamilies": [],
       "releaseVerification": {
-        "date": "2026-12-06",
-        "trackerEntries": 24,
+        "date": "2026-12-07",
+        "trackerEntries": 38,
         "sources": [
           "https://www.fortnite.com/battle-pass",
           "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
           "https://fortnite.gg/sprites",
-          "https://spritechecklist.org/new-sprites/"
+          "https://fortnitechestmap.com/fortnite-sprite-checklist/",
+          "https://spritetracker.app/"
         ],
-        "note": "Ten new families, the already-awarded Out of Time Nox, and three returning Base forms are live. Future rotation entries and unverified Unvaulted forms are excluded."
+        "note": "The current roster and independent checklists corroborate 17 released returning forms in the Water, Ghost, and Peeky Peely families, including the three Base forms already tracked. Future rotation entries and any separate, unverified Unvaulted forms remain excluded."
       }
     },
     {
