@@ -9,6 +9,8 @@ import treasureHuntersCatalog from "@/archive/chapter-7-mini-season.json";
 import LockerTools from "./LockerTools";
 import { requirePlayerName } from "../public/locker-tools.js";
 
+import { carryReturningProgress } from "../public/locker-progress.js";
+
 type SpriteFamily = { name: string; rarity: string; variants: string[] };
 type UnlockReward = { name: string; variant: string };
 type UnlockCode = {
@@ -36,6 +38,7 @@ type SeasonCatalog = {
   imageBase: string;
   storageKey: string;
   legacyStorageKeys?: string[];
+  returningProgress?: { seasonId: string; sourceFamilies: Record<string, string> };
   updatedDate: string;
   patch: string;
   assetVersion?: string;
@@ -112,7 +115,7 @@ function sanitizeProgress(value: unknown, season: SeasonCatalog): Progress {
   return clean;
 }
 
-function loadProgress(season: SeasonCatalog): Progress {
+function loadSeasonProgress(season: SeasonCatalog): Progress {
   const keys = [season.storageKey, ...(season.legacyStorageKeys ?? [])];
   for (const key of keys) {
     try {
@@ -124,6 +127,10 @@ function loadProgress(season: SeasonCatalog): Progress {
     } catch {}
   }
   return {};
+}
+
+function loadProgress(season: SeasonCatalog): Progress {
+  return carryReturningProgress(localStorage, season, CATALOGS, loadSeasonProgress(season));
 }
 
 const FOCUSABLE_SELECTOR = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), summary, [tabindex]:not([tabindex="-1"])';
@@ -661,7 +668,7 @@ export default function Home() {
 
       <aside className="sync-note">
         <span className="lock">⌁</span>
-        <div><strong>Each season saves separately on this device</strong><p>Switch seasons at any time without mixing checkmarks. Older progress is restored from the tracker’s previous saved data when available.</p></div>
+        <div><strong>Progress is saved on this device</strong><p>Returning Infinite Season 1 forms inherit saved Runners progress once. You can still edit each season’s checklist separately.</p></div>
       </aside>
 
       <footer>

@@ -40,9 +40,11 @@ const mime = {
 function browserHarness() {
   return `<script>
 localStorage.setItem('sprite-locker-progress-chapter-7-mini-season', JSON.stringify({"Halfpeel'd::Cursed":{acquired:true,mastered:true},"Sweet Dreams::Base":{acquired:true,mastered:true}}));
+localStorage.setItem('sprite-locker-progress-chapter-7-season-3', JSON.stringify({'Water::Gold':{acquired:true,mastered:true},'Peely::Base':{acquired:true,mastered:false}}));
 window.addEventListener("load", async () => {
   const currentKey = window.SPRITE_CATALOGS.seasons[0].storageKey;
-  const freshSeasonProgress = !Object.values(JSON.parse(localStorage.getItem(currentKey) || '{}')).some(s => s.acquired || s.mastered);
+  const initialProgress = JSON.parse(localStorage.getItem(currentKey) || '{}');
+  const returningProgressLoaded = Object.keys(initialProgress).length === 2 && initialProgress['Water::Gold']?.mastered === true && initialProgress['Peeky Peely::Base']?.acquired === true && initialProgress['Peeky Peely::Base']?.mastered === false;
   localStorage.setItem(currentKey, JSON.stringify({'Water::Base':{acquired:true,mastered:true},'Ghost::Base':{acquired:true,mastered:true}}));
   window.dispatchEvent(new Event('focus'));
   localStorage.setItem('sprite-locker-progress-chapter-7-season-4', JSON.stringify({ 'Adventure::Base': { acquired: true, mastered: true } }));
@@ -121,7 +123,7 @@ window.addEventListener("load", async () => {
     firstVariants,
     allNumbersHidden,
     releasedRosterShown,
-    freshSeasonProgress,
+    returningProgressLoaded, initialProgress,
   };
   menu.open = false;
   try {
@@ -513,7 +515,7 @@ test("live static tracker works at 320px in a real browser", async (context) => 
     assert.deepEqual(audit.firstVariants, ["Base", "Infinite", "Out of Time"]);
     assert.equal(audit.allNumbersHidden, true);
     assert.equal(audit.releasedRosterShown, true);
-    assert.equal(audit.freshSeasonProgress, true);
+    assert.equal(audit.returningProgressLoaded, true, JSON.stringify(audit.initialProgress));
     assert.equal(audit.treasureHuntersPreserved, true);
     assert.equal(audit.playerSetupError, undefined);
     for (const check of ['simplePlayerJoined', 'everyoneAutomatic', 'testerSuppressed', 'playerHidden', 'playerShownAgain', 'joinKeepsProgress', 'joinNoOverflow', 'namePanelCollapsed', 'namePanelReopens', 'joinUnlocksEditing']) assert.equal(audit[check], true, check);

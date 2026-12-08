@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "defaultSeasonId": "fortnite-infinite-season-1",
-  "assetVersion": "20261207-1",
+  "assetVersion": "20261207-2",
   "seasons": [
     {
       "schemaVersion": 1,
@@ -14,7 +14,7 @@
       "legacyStorageKeys": [],
       "updatedDate": "December 7, 2026",
       "patch": "v44.00",
-      "assetVersion": "20261207-1",
+      "assetVersion": "20261207-2",
       "familyOrder": [
         "Nox",
         "Specks",
@@ -42,12 +42,10 @@
         "Holofoil"
       ],
       "whatsNew": {
-        "title": "14 returning Sprite variants",
-        "intro": "The Infinite Season 1 checklist now includes 38 released forms.",
+        "title": "Returning Sprite progress carries over",
+        "intro": "Saved Runners progress can now carry over to Infinite Season 1.",
         "items": [
-          "Water adds Gold, Quack, Gummy, Galaxy, Gem, and Holofoil.",
-          "Ghost and Peeky Peely each add Gold, Gummy, Galaxy, and Holofoil.",
-          "Your existing Infinite Season 1 progress is unchanged."
+          "Matching Water, Ghost, and Peeky Peely forms inherit saved Acquired and Mastered status."
         ]
       },
       "unlockCodes": [],
@@ -184,6 +182,14 @@
           "https://spritetracker.app/"
         ],
         "note": "The current roster and independent checklists corroborate 17 released returning forms in the Water, Ghost, and Peeky Peely families, including the three Base forms already tracked. Future rotation entries and any separate, unverified Unvaulted forms remain excluded."
+      },
+      "returningProgress": {
+        "seasonId": "chapter-7-season-3",
+        "sourceFamilies": {
+          "Water": "Water",
+          "Ghost": "Ghost",
+          "Peeky Peely": "Peely"
+        }
       }
     },
     {

@@ -32,6 +32,10 @@ const tools = (await readFile(toolUrl, 'utf8')).replace(/(locker-(?:catalogs|sha
 await writeFile(toolUrl, tools);
 await writeFile(new URL('docs/locker-tools.js', root), tools);
 await writeFile(new URL('docs/locker-sharing.js', root), await readFile(new URL('public/locker-sharing.js', root)));
+await writeFile(new URL('docs/locker-progress.js', root), await readFile(new URL('public/locker-progress.js', root)));
+const appUrl = new URL('docs/app.js', root);
+const app = (await readFile(appUrl, 'utf8')).replace(/locker-progress\.js(?:\?v=[^']+)?'/g, `locker-progress.js?v=${current.assetVersion}'`);
+await writeFile(appUrl, app);
 const stateUrl = new URL('public/locker-state.js', root);
 const state = (await readFile(stateUrl, 'utf8')).replace(/locker-sharing\.js(?:\?v=[^']+)?'/g, `locker-sharing.js?v=${current.assetVersion}'`);
 await writeFile(stateUrl, state); await writeFile(new URL('docs/locker-state.js', root), state);

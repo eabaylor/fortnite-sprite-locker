@@ -1,3 +1,5 @@
+import { carryReturningProgress } from './locker-progress.js?v=20261207-2';
+
 const BUNDLE = window.SPRITE_CATALOGS;
 const CATALOGS = BUNDLE.seasons;
 const RELEASE_VERSION = BUNDLE.assetVersion;
@@ -81,7 +83,7 @@ function sanitizeProgress(value) {
   return clean;
 }
 
-function loadProgress() {
+function loadSeasonProgress() {
   for (const key of [season.storageKey, ...(season.legacyStorageKeys || [])]) {
     try {
       const saved = localStorage.getItem(key);
@@ -92,6 +94,10 @@ function loadProgress() {
     } catch {}
   }
   return {};
+}
+
+function loadProgress() {
+  return carryReturningProgress(localStorage, season, CATALOGS, loadSeasonProgress());
 }
 
 progress = loadProgress();
