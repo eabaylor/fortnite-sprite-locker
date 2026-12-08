@@ -1,8 +1,8 @@
 export const SHARE_ORIGIN = 'https://sprite-locker-checklist.eabaylor.chatgpt.site';
 const idPattern = /^[A-Za-z0-9_-]{16}$/;
 // Display suppression only: keep test lockers, writer keys, and progress intact.
-const suppressedPlayerIds = new Set(['nk_eJM74lyrRyLH_', 'EsGZ4L67AFZ3BrT-']);
-const suppressedPlayerNames = new Set(['toby chat gpt tester', 'toby tester account']);
+const suppressedPlayerIds = new Set(['nk_eJM74lyrRyLH_', 'EsGZ4L67AFZ3BrT-', 'eQWC9znJ11_kCO6s', '0ClXD3rcUiUm7v4G', '4VMb6nJY73hluJQI', 'BNSNAvHWLqy4tWH4']);
+const suppressedPlayerNames = new Set(['toby chat gpt tester', 'toby chatgpt test', 'toby tester account']);
 export function isSuppressedPlayer(player) {
   const name = String(player?.name || '').normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();
   return suppressedPlayerIds.has(player?.shareId || player?.id) || suppressedPlayerNames.has(name);

@@ -1,4 +1,4 @@
-import { carryReturningProgress } from './locker-progress.js?v=20261207-2';
+import { carryReturningProgress } from './locker-progress.js?v=20261207-3';
 
 const BUNDLE = window.SPRITE_CATALOGS;
 const CATALOGS = BUNDLE.seasons;

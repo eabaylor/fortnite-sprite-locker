@@ -1,6 +1,6 @@
-import catalogs from './locker-catalogs.js?v=20261207-2';
-import { SHARE_ORIGIN, sharedLockerId, publishSharedSnapshot, searchPlayers, directoryNickname, isSuppressedPlayer } from './locker-sharing.js?v=20261207-2';
-import { createLockerSync, PROFILE_KEY } from './locker-state.js?v=20261207-2';
+import catalogs from './locker-catalogs.js?v=20261207-3';
+import { SHARE_ORIGIN, sharedLockerId, publishSharedSnapshot, searchPlayers, directoryNickname, isSuppressedPlayer } from './locker-sharing.js?v=20261207-3';
+import { createLockerSync, PROFILE_KEY } from './locker-state.js?v=20261207-3';
 export function requirePlayerName() {
   try {
     const profile = JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null');

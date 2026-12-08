@@ -1,7 +1,7 @@
 window.SPRITE_CATALOGS = {
   "schemaVersion": 1,
   "defaultSeasonId": "fortnite-infinite-season-1",
-  "assetVersion": "20261207-2",
+  "assetVersion": "20261207-3",
   "seasons": [
     {
       "schemaVersion": 1,
@@ -14,7 +14,7 @@ window.SPRITE_CATALOGS = {
       "legacyStorageKeys": [],
       "updatedDate": "December 7, 2026",
       "patch": "v44.00",
-      "assetVersion": "20261207-2",
+      "assetVersion": "20261207-3",
       "familyOrder": [
         "Nox",
         "Specks",

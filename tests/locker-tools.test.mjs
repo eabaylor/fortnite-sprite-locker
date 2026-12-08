@@ -23,6 +23,10 @@ test('only the specified tester identities are suppressed, even after a rename',
   assert.equal(isSuppressedPlayer({ name: 'Toby Tester account' }), true);
   assert.equal(isSuppressedPlayer({ shareId: 'nk_eJM74lyrRyLH_', name: 'Renamed test locker' }), true);
   assert.equal(isSuppressedPlayer({ id: 'EsGZ4L67AFZ3BrT-', name: 'Another name' }), true);
+  assert.equal(isSuppressedPlayer({ name: 'Toby ChatGPT TEST' }), true);
+  for (const id of ['eQWC9znJ11_kCO6s', '0ClXD3rcUiUm7v4G', '4VMb6nJY73hluJQI', 'BNSNAvHWLqy4tWH4']) {
+    assert.equal(isSuppressedPlayer({ id, name: 'Renamed test locker' }), true);
+  }
   for (const name of ['MamaPjama', 'Toby', 'Tester', 'Eric']) assert.equal(isSuppressedPlayer({ name }), false);
 });
 
