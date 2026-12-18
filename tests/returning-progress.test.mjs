@@ -11,7 +11,7 @@ const catalogs = [infinite, treasure, runners];
 const acquired = { acquired: true, mastered: false };
 const mastered = { acquired: true, mastered: true };
 
-test('returning forms inherit only matching Runners progress, including the renamed Peely', () => {
+test('returning forms inherit matching progress from Runners and Treasure Hunters, including the renamed Peely', () => {
   const previous = {
     'Water::Gold': acquired,
     'Ghost::Galaxy': { acquired: false, mastered: true },
@@ -35,6 +35,7 @@ test('returning forms inherit only matching Runners progress, including the rena
     ...existing,
     'Ghost::Galaxy': mastered,
     'Peeky Peely::Base': acquired,
+    "Halfpeel'd::Base": mastered,
   });
   assert.deepEqual(JSON.parse(values.get(infinite.storageKey)), carried);
   assert.deepEqual(JSON.parse(values.get(runners.legacyStorageKeys[0])), previous);

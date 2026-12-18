@@ -7,9 +7,9 @@
   "imageBase": "seasons/fortnite-infinite-season-1/sprites",
   "storageKey": "sprite-locker-progress-fortnite-infinite-season-1",
   "legacyStorageKeys": [],
-  "updatedDate": "December 13, 2026",
-  "patch": "v44.00",
-  "assetVersion": "20261213-1",
+  "updatedDate": "December 18, 2026",
+  "patch": "v44.10",
+  "assetVersion": "20261218-1",
   "familyOrder": [
     "Nox",
     "Specks",
@@ -27,7 +27,17 @@
     "Air",
     "Seven",
     "Aura",
-    "Zero Point"
+    "Zero Point",
+    "Pepp",
+    "Chiri",
+    "Snowbud",
+    "Glitch",
+    "Halfpeel'd",
+    "Barry O'Fish",
+    "Chester",
+    "Lil' Squibbly",
+    "Sweet Dreams",
+    "Zee"
   ],
   "variantOrder": [
     "Base",
@@ -39,14 +49,16 @@
     "Galaxy",
     "Gem",
     "Holofoil",
-    "Cube"
+    "Cube",
+    "Fortune",
+    "Cursed"
   ],
   "whatsNew": {
-    "title": "Four returning Sprites",
-    "intro": "Air, Seven, Aura, and Zero Point returned during Infinite Hours on December 12.",
+    "title": "Winterfest Sprites",
+    "intro": "Winterfest adds 26 collectible forms to Infinite Season 1.",
     "items": [
-      "The four returning Sprites add 23 forms, bringing the checklist to 61.",
-      "Matching forms carry over saved Acquired and Mastered progress from Runners."
+      "Pepp, Chiri, Snowbud, and Glitch each have Base and Infinite forms.",
+      "Six Treasure Hunters Sprites return with 18 forms and carry over matching saved progress."
     ]
   },
   "unlockCodes": [],
@@ -214,33 +226,132 @@
         "Holofoil",
         "Cube"
       ]
+    },
+    {
+      "name": "Pepp",
+      "rarity": "Rare",
+      "variants": [
+        "Base",
+        "Infinite"
+      ]
+    },
+    {
+      "name": "Chiri",
+      "rarity": "Epic",
+      "variants": [
+        "Base",
+        "Infinite"
+      ]
+    },
+    {
+      "name": "Snowbud",
+      "rarity": "Legendary",
+      "variants": [
+        "Base",
+        "Infinite"
+      ]
+    },
+    {
+      "name": "Glitch",
+      "rarity": "Mythic",
+      "variants": [
+        "Base",
+        "Infinite"
+      ]
+    },
+    {
+      "name": "Halfpeel'd",
+      "rarity": "Rare",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Barry O'Fish",
+      "rarity": "Rare",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Chester",
+      "rarity": "Epic",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Lil' Squibbly",
+      "rarity": "Epic",
+      "variants": [
+        "Base",
+        "Fortune",
+        "Cursed",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Sweet Dreams",
+      "rarity": "Mythic",
+      "variants": [
+        "Base"
+      ]
+    },
+    {
+      "name": "Zee",
+      "rarity": "Mythic",
+      "variants": [
+        "Base"
+      ]
     }
   ],
   "sourceUrl": "https://fortnite.gg/sprites",
-  "officialSourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+  "officialSourceUrl": "https://communities.epicgames.com/thread/v44-10-fortnite-battle-royale-update-notes/cnLF",
   "unavailableFamilies": [],
   "releaseVerification": {
-    "date": "2026-12-13",
-    "trackerEntries": 61,
+    "date": "2026-12-18",
+    "trackerEntries": 87,
     "sources": [
-      "https://www.fortnite.com/battle-pass",
-      "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
-      "https://communities.epicgames.com/thread/infinite-hours-december-12/GKKi",
+      "https://communities.epicgames.com/thread/v44-10-fortnite-battle-royale-update-notes/cnLF",
       "https://fortnite.gg/sprites",
-      "https://spritechecklist.org/new-sprites/"
+      "https://spritebroker.com/news/winterfest-sprites-december-17",
+      "https://spritechecklist.org/new-sprites/",
+      "https://addi.yt/sprites"
     ],
-    "note": "The December 12 rotation released five Air, five Seven, five Aura, and eight Zero Point forms. Reissued forms retain their original collection identifiers."
+    "note": "Eight new Winterfest forms and 18 returning Treasure Hunters forms are obtainable. Epic dates Frozen variants for December 24."
   },
-  "returningProgress": {
-    "seasonId": "chapter-7-season-3",
-    "sourceFamilies": {
-      "Water": "Water",
-      "Ghost": "Ghost",
-      "Peeky Peely": "Peely",
-      "Air": "Air",
-      "Seven": "Seven",
-      "Aura": "Aura",
-      "Zero Point": "Zero Point"
+  "returningProgress": [
+    {
+      "seasonId": "chapter-7-season-3",
+      "sourceFamilies": {
+        "Water": "Water",
+        "Ghost": "Ghost",
+        "Peeky Peely": "Peely",
+        "Air": "Air",
+        "Seven": "Seven",
+        "Aura": "Aura",
+        "Zero Point": "Zero Point"
+      }
+    },
+    {
+      "seasonId": "chapter-7-mini-season",
+      "sourceFamilies": {
+        "Halfpeel'd": "Halfpeel'd",
+        "Barry O'Fish": "Barry O'Fish",
+        "Chester": "Chester",
+        "Lil' Squibbly": "Lil' Squibbly",
+        "Sweet Dreams": "Sweet Dreams",
+        "Zee": "Zee"
+      }
     }
-  }
+  ]
 }

@@ -3,14 +3,8 @@
  * intact and let later edits to an imported form persist in this season.
  */
 export function carryReturningProgress(storage, season, catalogs, progress) {
-  const link = season.returningProgress;
-  if (!link) return progress;
-
-  const source = catalogs.find((catalog) => catalog.seasonId === link.seasonId);
-  if (!source) return progress;
-
-  const sourceProgress = readProgress(storage, [source.storageKey, ...(source.legacyStorageKeys ?? [])]);
-  if (!sourceProgress) return progress;
+  const links = season.returningProgress;
+  if (!links) return progress;
 
   const markerKey = `${season.storageKey}-returning-imports`;
   const savedImports = readProgress(storage, [markerKey]);
@@ -18,20 +12,28 @@ export function carryReturningProgress(storage, season, catalogs, progress) {
   const next = { ...progress };
   let changed = false;
 
-  for (const family of season.families) {
-    if (!Object.hasOwn(link.sourceFamilies, family.name)) continue;
-    const sourceName = link.sourceFamilies[family.name];
-    const sourceFamily = source.families.find(({ name }) => name === sourceName);
-    for (const variant of family.variants) {
-      const key = `${family.name}::${variant}`;
-      if (!sourceFamily?.variants.includes(variant) || imported.has(key)) continue;
+  for (const link of Array.isArray(links) ? links : [links]) {
+    const source = catalogs.find((catalog) => catalog.seasonId === link.seasonId);
+    if (!source) continue;
 
-      const saved = sourceProgress[`${sourceName}::${variant}`];
-      if (saved?.acquired !== true && saved?.mastered !== true) continue;
+    const sourceProgress = readProgress(storage, [source.storageKey, ...(source.legacyStorageKeys ?? [])]);
+    if (!sourceProgress) continue;
 
-      next[key] = { acquired: true, mastered: saved.mastered === true || progress[key]?.mastered === true };
-      imported.add(key);
-      changed = true;
+    for (const family of season.families) {
+      if (!Object.hasOwn(link.sourceFamilies, family.name)) continue;
+      const sourceName = link.sourceFamilies[family.name];
+      const sourceFamily = source.families.find(({ name }) => name === sourceName);
+      for (const variant of family.variants) {
+        const key = `${family.name}::${variant}`;
+        if (!sourceFamily?.variants.includes(variant) || imported.has(key)) continue;
+
+        const saved = sourceProgress[`${sourceName}::${variant}`];
+        if (saved?.acquired !== true && saved?.mastered !== true) continue;
+
+        next[key] = { acquired: true, mastered: saved.mastered === true || progress[key]?.mastered === true };
+        imported.add(key);
+        changed = true;
+      }
     }
   }
 

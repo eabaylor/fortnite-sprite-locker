@@ -38,8 +38,8 @@ test("catalog has unique active entries and matching artwork", async () => {
   assert.equal(catalog.seasonId, "fortnite-infinite-season-1");
   assert.equal(catalog.storageKey, "sprite-locker-progress-fortnite-infinite-season-1");
   assert.deepEqual(catalog.legacyStorageKeys, []);
-  assert.equal(entries.length, 61);
-  assert.equal(entries.filter(({ variant }) => variant === "Infinite").length, 10);
+  assert.equal(entries.length, 87);
+  assert.equal(entries.filter(({ variant }) => variant === "Infinite").length, 14);
   assert.deepEqual(catalog.families.find(f => f.name === "Nox")?.variants, ["Base", "Out of Time", "Infinite"]);
   assert.deepEqual(catalog.families.find(f => f.name === "Water")?.variants, ["Base", "Gold", "Quack", "Gummy", "Galaxy", "Gem", "Holofoil"]);
   assert.deepEqual(catalog.families.find(f => f.name === "Ghost")?.variants, ["Base", "Gold", "Gummy", "Galaxy", "Holofoil"]);
@@ -49,8 +49,8 @@ test("catalog has unique active entries and matching artwork", async () => {
   assert.equal(treasureHunters.storageKey, "sprite-locker-progress-chapter-7-mini-season");
   assert.equal(treasureHunters.families.flatMap(f => f.variants).length, 59);
   assert.ok(catalog.whatsNew.items.length >= 1 && catalog.whatsNew.items.length <= 4);
-  assert.deepEqual(catalog.familyOrder, ["Nox","Specks","Stitchup","Fixem","Burdie","Durrry","Maddival","Cammo","Dirk","Fin","Water","Ghost","Peeky Peely","Air","Seven","Aura","Zero Point"]);
-  assert.deepEqual(catalog.variantOrder, ["Base", "Infinite", "Out of Time", "Gold", "Quack", "Gummy", "Galaxy", "Gem", "Holofoil", "Cube"]);
+  assert.deepEqual(catalog.familyOrder, ["Nox","Specks","Stitchup","Fixem","Burdie","Durrry","Maddival","Cammo","Dirk","Fin","Water","Ghost","Peeky Peely","Air","Seven","Aura","Zero Point","Pepp","Chiri","Snowbud","Glitch","Halfpeel'd","Barry O'Fish","Chester","Lil' Squibbly","Sweet Dreams","Zee"]);
+  assert.deepEqual(catalog.variantOrder, ["Base", "Infinite", "Out of Time", "Gold", "Quack", "Gummy", "Galaxy", "Gem", "Holofoil", "Cube", "Fortune", "Cursed"]);
   assert.deepEqual(new Set(catalog.familyOrder), new Set(catalog.families.map(({ name }) => name)));
   assert.deepEqual(new Set(catalog.variantOrder), new Set(catalog.families.flatMap(({ variants }) => variants)));
 
@@ -143,7 +143,7 @@ test("server renders the real tracker with current season and all cards", async 
   assert.doesNotMatch(html, /Sprite Codes/);
   assert.doesNotMatch(html, /Other Codes/);
   assert.doesNotMatch(html, /class="whats-new-trigger"/);
-  assert.equal((html.match(/class="sprite-card /g) ?? []).length, 61);
+  assert.equal((html.match(/class="sprite-card /g) ?? []).length, 87);
   const familyNames = [...html.matchAll(/<h3>([^<]+)<\/h3>/g)].map((match) => match[1].replaceAll('&#x27;', "'"));
   assert.deepEqual(familyNames, catalog.familyOrder);
   assert.doesNotMatch(html, /Your site is taking shape|Building your site/);

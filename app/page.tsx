@@ -38,7 +38,7 @@ type SeasonCatalog = {
   imageBase: string;
   storageKey: string;
   legacyStorageKeys?: string[];
-  returningProgress?: { seasonId: string; sourceFamilies: Record<string, string> };
+  returningProgress?: Array<{ seasonId: string; sourceFamilies: Record<string, string> }>;
   updatedDate: string;
   patch: string;
   assetVersion?: string;
@@ -668,7 +668,7 @@ export default function Home() {
 
       <aside className="sync-note">
         <span className="lock">⌁</span>
-        <div><strong>Progress is saved on this device</strong><p>Returning Infinite Season 1 forms inherit saved Runners progress once. You can still edit each season’s checklist separately.</p></div>
+        <div><strong>Progress is saved on this device</strong><p>Returning Infinite Season 1 forms inherit matching saved progress once. You can still edit each season’s checklist separately.</p></div>
       </aside>
 
       <footer>
