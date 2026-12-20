@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "defaultSeasonId": "fortnite-infinite-season-1",
-  "assetVersion": "20261218-1",
+  "assetVersion": "20261220-1",
   "seasons": [
     {
       "schemaVersion": 1,
@@ -12,9 +12,9 @@
       "imageBase": "seasons/fortnite-infinite-season-1/sprites",
       "storageKey": "sprite-locker-progress-fortnite-infinite-season-1",
       "legacyStorageKeys": [],
-      "updatedDate": "December 18, 2026",
+      "updatedDate": "December 20, 2026",
       "patch": "v44.10",
-      "assetVersion": "20261218-1",
+      "assetVersion": "20261220-1",
       "familyOrder": [
         "Nox",
         "Specks",
@@ -56,14 +56,14 @@
         "Holofoil",
         "Cube",
         "Fortune",
-        "Cursed"
+        "Cursed",
+        "Frozen"
       ],
       "whatsNew": {
-        "title": "Winterfest Sprites",
-        "intro": "Winterfest adds 26 collectible forms to Infinite Season 1.",
+        "title": "Frozen Nox is available",
+        "intro": "The Infinite Season 1 checklist now includes Frozen Nox.",
         "items": [
-          "Pepp, Chiri, Snowbud, and Glitch each have Base and Infinite forms.",
-          "Six Treasure Hunters Sprites return with 18 forms and carry over matching saved progress."
+          "Master 12 Sprites to unlock Frozen Nox on the Sprite Mastery reward track."
         ]
       },
       "unlockCodes": [],
@@ -75,7 +75,8 @@
           "variants": [
             "Base",
             "Out of Time",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -323,16 +324,15 @@
       "officialSourceUrl": "https://communities.epicgames.com/thread/v44-10-fortnite-battle-royale-update-notes/cnLF",
       "unavailableFamilies": [],
       "releaseVerification": {
-        "date": "2026-12-18",
-        "trackerEntries": 87,
+        "date": "2026-12-20",
+        "trackerEntries": 88,
         "sources": [
-          "https://communities.epicgames.com/thread/v44-10-fortnite-battle-royale-update-notes/cnLF",
-          "https://fortnite.gg/sprites",
-          "https://spritebroker.com/news/winterfest-sprites-december-17",
+          "https://www.epicgames.com/help/c-34254770/c-Trending_0/why-can-t-i-find-nox-sprite-variants-in-my-fortnite-sprite-collection-a20777754",
+          "https://fortnite.gg/sprites/367-frozen-nox",
           "https://spritechecklist.org/new-sprites/",
-          "https://addi.yt/sprites"
+          "https://communities.epicgames.com/thread/v44-10-fortnite-battle-royale-update-notes/cnLF"
         ],
-        "note": "Eight new Winterfest forms and 18 returning Treasure Hunters forms are obtainable. Epic dates Frozen variants for December 24."
+        "note": "Epic confirms Frozen Nox is obtainable through Sprite Mastery. The wider Frozen release is scheduled for December 24. The six Treasure Hunters families remain listed under the mid-season append-only rule, although the current directory no longer lists them as current."
       },
       "returningProgress": [
         {
