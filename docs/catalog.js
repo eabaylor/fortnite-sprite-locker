@@ -1,7 +1,7 @@
 window.SPRITE_CATALOGS = {
   "schemaVersion": 1,
   "defaultSeasonId": "fortnite-infinite-season-1",
-  "assetVersion": "20261220-1",
+  "assetVersion": "20261225-1",
   "seasons": [
     {
       "schemaVersion": 1,
@@ -12,9 +12,9 @@ window.SPRITE_CATALOGS = {
       "imageBase": "seasons/fortnite-infinite-season-1/sprites",
       "storageKey": "sprite-locker-progress-fortnite-infinite-season-1",
       "legacyStorageKeys": [],
-      "updatedDate": "December 20, 2026",
+      "updatedDate": "December 25, 2026",
       "patch": "v44.10",
-      "assetVersion": "20261220-1",
+      "assetVersion": "20261225-1",
       "familyOrder": [
         "Nox",
         "Specks",
@@ -60,10 +60,12 @@ window.SPRITE_CATALOGS = {
         "Frozen"
       ],
       "whatsNew": {
-        "title": "Frozen Nox is available",
-        "intro": "The Infinite Season 1 checklist now includes Frozen Nox.",
+        "title": "The Frozen Sprite collection is live",
+        "intro": "Drop Day adds 13 more Frozen variants to Infinite Season 1.",
         "items": [
-          "Master 12 Sprites to unlock Frozen Nox on the Sprite Mastery reward track."
+          "Frozen Specks, Stitchup, Fixem, Burdie, Durrry, Maddival, Cammo, Dirk, Fin, Pepp, Chiri, Snowbud and Glitch are now collectible.",
+          "Frozen Sprites increase the chance of Legendary loot in Chests you open.",
+          "Frozen Nox remains available through Sprite Mastery, completing the 14-variant Frozen collection."
         ]
       },
       "unlockCodes": [],
@@ -84,7 +86,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Rare",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -92,7 +95,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Rare",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -100,7 +104,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Rare",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -108,7 +113,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Epic",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -116,7 +122,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Epic",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -124,7 +131,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Epic",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -132,7 +140,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Legendary",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -140,7 +149,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Legendary",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -148,7 +158,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Mythic",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -238,7 +249,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Rare",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -246,7 +258,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Epic",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -254,7 +267,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Legendary",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -262,7 +276,8 @@ window.SPRITE_CATALOGS = {
           "rarity": "Mythic",
           "variants": [
             "Base",
-            "Infinite"
+            "Infinite",
+            "Frozen"
           ]
         },
         {
@@ -324,15 +339,16 @@ window.SPRITE_CATALOGS = {
       "officialSourceUrl": "https://communities.epicgames.com/thread/v44-10-fortnite-battle-royale-update-notes/cnLF",
       "unavailableFamilies": [],
       "releaseVerification": {
-        "date": "2026-12-20",
-        "trackerEntries": 88,
+        "date": "2026-12-25",
+        "trackerEntries": 101,
         "sources": [
-          "https://www.epicgames.com/help/c-34254770/c-Trending_0/why-can-t-i-find-nox-sprite-variants-in-my-fortnite-sprite-collection-a20777754",
-          "https://fortnite.gg/sprites/367-frozen-nox",
+          "https://x.com/FortniteStatus/status/2136149294998552774",
+          "https://communities.epicgames.com/thread/v44-10-fortnite-battle-royale-update-notes/cnLF",
+          "https://clancamp.gg/news/fortnite-drop-day-december-24-frozen-sprites",
           "https://spritechecklist.org/new-sprites/",
-          "https://communities.epicgames.com/thread/v44-10-fortnite-battle-royale-update-notes/cnLF"
+          "https://www.fnsprites.info/news.html"
         ],
-        "note": "Epic confirms Frozen Nox is obtainable through Sprite Mastery. The wider Frozen release is scheduled for December 24. The six Treasure Hunters families remain listed under the mid-season append-only rule, although the current directory no longer lists them as current."
+        "note": "Epic confirmed Frozen Sprites were enabled in Battle Royale on December 24 at 17:17 UTC following a delay. The updated released roster has 14 Frozen forms, including the previously available Frozen Nox. The six Treasure Hunters families remain listed under the midseason append-only rule, although the current directory no longer lists them as current."
       },
       "returningProgress": [
         {

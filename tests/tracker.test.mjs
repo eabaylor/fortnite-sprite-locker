@@ -38,8 +38,10 @@ test("catalog has unique active entries and matching artwork", async () => {
   assert.equal(catalog.seasonId, "fortnite-infinite-season-1");
   assert.equal(catalog.storageKey, "sprite-locker-progress-fortnite-infinite-season-1");
   assert.deepEqual(catalog.legacyStorageKeys, []);
-  assert.equal(entries.length, 88);
+  assert.equal(entries.length, 101);
   assert.equal(entries.filter(({ variant }) => variant === "Infinite").length, 14);
+  assert.equal(entries.filter(({ variant }) => variant === "Frozen").length, 14);
+  assert.deepEqual(entries.filter(({ variant }) => variant === "Frozen").map(({ family }) => family.name), ["Nox", "Specks", "Stitchup", "Fixem", "Burdie", "Durrry", "Maddival", "Cammo", "Dirk", "Fin", "Pepp", "Chiri", "Snowbud", "Glitch"]);
   assert.deepEqual(catalog.families.find(f => f.name === "Nox")?.variants, ["Base", "Out of Time", "Infinite", "Frozen"]);
   assert.deepEqual(catalog.families.find(f => f.name === "Water")?.variants, ["Base", "Gold", "Quack", "Gummy", "Galaxy", "Gem", "Holofoil"]);
   assert.deepEqual(catalog.families.find(f => f.name === "Ghost")?.variants, ["Base", "Gold", "Gummy", "Galaxy", "Holofoil"]);
@@ -143,7 +145,7 @@ test("server renders the real tracker with current season and all cards", async 
   assert.doesNotMatch(html, /Sprite Codes/);
   assert.doesNotMatch(html, /Other Codes/);
   assert.doesNotMatch(html, /class="whats-new-trigger"/);
-  assert.equal((html.match(/class="sprite-card /g) ?? []).length, 88);
+  assert.equal((html.match(/class="sprite-card /g) ?? []).length, 101);
   const familyNames = [...html.matchAll(/<h3>([^<]+)<\/h3>/g)].map((match) => match[1].replaceAll('&#x27;', "'"));
   assert.deepEqual(familyNames, catalog.familyOrder);
   assert.doesNotMatch(html, /Your site is taking shape|Building your site/);
